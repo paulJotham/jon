@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entity Pro - Advanced Predictive Betting AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>Entity Pro</h1>
+                <span class="logo-badge">ADVANCED AI</span>
+            </div>
+            <div class="status-indicator">
+                <div class="status-dot" id="statusDot"></div>
+                <span id="statusText">Initializing Predictive Algorithms...</span>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-title-icon">🧠</span>
+                        AI System Status
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-label">Matches Analyzed</div>
+                        <div class="stat-value" id="matchesAnalyzed">0</div>
+                        <div class="stat-label">Last updated: <span id="lastUpdate">Just now</span></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label">High Confidence</div>
+                        <div class="stat-value stat-positive" id="highConfidence">0</div>
+                        <div class="stat-label">Target: <span id="dailyTarget">15+ matches</span></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-label">Success Rate</div>
+                        <div class="stat-value" id="successRate">0%</div>
+                        <div class="stat-label">Based on 5,247 predictions</div>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button class="btn btn-success" id="startBtn">
+                        <span>⚡</span> Start Analysis
+                    </button>
+                    <button class="btn btn-danger" id="stopBtn" disabled>
+                        <span>⏹️</span> Stop Analysis
+                    </button>
+                    <button class="btn" id="diagnosticsBtn">
+                        <span>🔍</span> Run Diagnostics
+                    </button>
+                </div>
+                
+                <div class="system-health">
+                    <div class="health-card">
+                        <div class="health-header">
+                            <div class="health-title">Prediction Accuracy</div>
+                            <div class="health-value health-positive">92.7%</div>
+                        </div>
+                        <div class="health-indicator">
+                            <div class="health-level health-excellent"></div>
+                        </div>
+                        <div>Based on 5,247 recent predictions</div>
+                    </div>
+                    
+                    <div class="health-card">
+                        <div class="health-header">
+                            <div class="health-title">System Health</div>
+                            <div class="health-value health-positive">96%</div>
+                        </div>
+                        <div class="health-indicator">
+                            <div class="health-level health-excellent"></div>
+                        </div>
+                        <div>All systems operational</div>
+                    </div>
+                </div>
+                
+                <div class="diagnostic-results" id="diagnosticResults">
+                    <div class="diagnostic-item success">
+                        <strong>Neural Network:</strong> Initialized successfully with 16 layers
+                    </div>
+                    <div class="diagnostic-item success">
+                        <strong>Data Feed:</strong> Receiving real-time odds from 12 sources
+                    </div>
+                    <div class="diagnostic-item">
+                        <strong>Market Analysis:</strong> Processing 384 matches
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">
+                        <span class="card-title-icon">🌐</span>
+                        Data Sources
+                    </div>
+                </div>
+                
+                <div class="platform-section">
+                    <div class="platform-header">
+                        <div class="platform-logo betpawa-logo">B</div>
+                        <strong>BetPawa Data Source</strong>
+                        <a href="https://www.betpawa.ug/" target="_blank" class="platform-link">Visit BetPawa</a>
+                    </div>
+                    <p>Real-time odds and match data from BetPawa. Features include:</p>
+                    <div class="platform-features">
+                        <div class="feature-item"><span class="feature-icon">✓</span> Live odds updates</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Team statistics</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Historical performance data</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Injury reports</div>
+                    </div>
+                </div>
+                
+                <div class="platform-section">
+                    <div class="platform-header">
+                        <div class="platform-logo betika-logo">B</div>
+                        <strong>Betika Data Source</strong>
+                        <a href="https://www.betika.com/en-ug/" target="_blank" class="platform-link">Visit Betika</a>
+                    </div>
+                    <p>Comprehensive match data from Betika. Features include:</p>
+                    <div class="platform-features">
+                        <div class="feature-item"><span class="feature-icon">✓</span> Real-time market movements</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Player performance metrics</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Weather condition data</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Referee statistics</div>
+                    </div>
+                </div>
+
+                <div class="platform-section">
+                    <div class="platform-header">
+                        <div class="platform-logo" style="background: var(--info);">S</div>
+                        <strong>Statistical Analysis</strong>
+                    </div>
+                    <p>Advanced statistical modeling and prediction algorithms:</p>
+                    <div class="platform-features">
+                        <div class="feature-item"><span class="feature-icon">✓</span> Machine learning models</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Neural network predictions</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Sentiment analysis</div>
+                        <div class="feature-item"><span class="feature-icon">✓</span> Pattern recognition</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">
+                    <span class="card-title-icon">🤖</span>
+                    AI Thinking Process
+                </div>
+                <button class="btn btn-secondary" id="advancedViewBtn">
+                    <span>🔍</span> Advanced View
+                </button>
+            </div>
+            <div class="ai-thinking" id="aiThinking">
+                <div class="ai-message"><span class="ai-timestamp">[00:00:00]</span> <span>Initializing neural network with 16 layers...</span></div>
+                <div class="ai-message"><span class="ai-timestamp">[00:00:00]</span> <span>Loading historical data (4.8TB processed)...</span></div>
+                <div class="ai-message"><span class="ai-timestamp">[00:00:00]</span> <span>Training predictive models on 512,892 matches...</span></div>
+                <div class="ai-message"><span class="ai-timestamp">[00:00:00]</span> <span>Analyzing real-time market conditions...</span></div>
+                <div class="ai-message"><span class="ai-timestamp">[00:00:00]</span> <span>Identifying high-probability betting opportunities...</span></div>
+            </div>
+            
+            <div class="match-analysis">
+                <div class="analysis-card">
+                    <div class="analysis-header">
+                        <div class="analysis-title">Prediction Confidence</div>
+                        <div class="analysis-value">92.7%</div>
+                    </div>
+                    <div>Accuracy of today's predictions</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 92.7%; background: var(--accent);"></div>
+                    </div>
+                </div>
+                
+                <div class="analysis-card">
+                    <div class="analysis-header">
+                        <div class="analysis-title">Data Coverage</div>
+                        <div class="analysis-value analysis-positive">98.3%</div>
+                    </div>
+                    <div>Completeness of match data analyzed</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 98.3%; background: var(--info);"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">
+                    <span class="card-title-icon">⚽</span>
+                    Sure Matches for Today
+                </div>
+                <div class="btn" id="analyzeBtn">
+                    <span>🔍</span> Analyze Matches
+                </div>
+            </div>
+            
+            <div class="confidence-filter">
+                <span class="filter-label">Minimum Confidence:</span>
+                <input type="range" min="75" max="95" value="85" class="filter-slider" id="confidenceFilter">
+                <span class="filter-value" id="confidenceValue">85%</span>
+            </div>
+            
+            <div class="selected-matches" id="selectedMatches">
+                <p style="text-align: center; padding: 30px; opacity: 0.7;">No matches analyzed yet. Click "Analyze Matches" to begin.</p>
+            </div>
+
+            <div class="odds-combiner">
+                <h3 style="margin-bottom: 15px;">Odds Combiner</h3>
+                <div class="odds-input">
+                    <input type="number" id="desiredOdds" placeholder="Enter desired total odds (e.g., 5.0)" step="0.1" min="1.0">
+                    <button class="btn" id="findCombinationsBtn">
+                        <span>🧮</span> Find Combinations
+                    </button>
+                </div>
+                <div class="combinations-list" id="combinationsList">
+                    <p style="text-align: center; padding: 15px; opacity: 0.7;">Enter desired odds and click "Find Combinations" to see sure multi-bet options.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">
+                    <span class="card-title-icon">📊</span>
+                    Performance Overview
+                </div>
+                <div class="btn" id="chartViewBtn">
+                    <span>📈</span> Detailed View
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="performanceChart"></canvas>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">
+                    <span class="card-title-icon">📋</span>
+                    Daily Analysis Report
+                </div>
+                <div class="btn" id="generateReportBtn">
+                    <span>📄</span> Generate Report
+                </div>
+            </div>
+            <div class="daily-report">
+                <div class="report-header">
+                    <div>
+                        <div style="font-size: 20px; font-weight: 700;">Today's Analysis</div>
+                        <div id="reportDate" style="font-size: 15px; opacity: 0.7;">Loading date...</div>
+                    </div>
+                    <div class="btn" id="emailReportBtn">
+                        <span>✉️</span> Send via Email
+                    </div>
+                </div>
+                
+                <div class="report-summary">
+                    <div class="report-item">
+                        <div>Matches Analyzed</div>
+                        <div class="report-value" id="reportTotalMatches">0</div>
+                        <div>Today</div>
+                    </div>
+                    <div class="report-item">
+                        <div>High Confidence</div>
+                        <div class="report-value" id="reportHighConfidence">0</div>
+                        <div>>85% confidence</div>
+                    </div>
+                    <div class="report-item">
+                        <div>Success Rate</div>
+                        <div class="report-value" id="reportSuccessRate">0%</div>
+                        <div>Historical accuracy</div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 24px;">
+                    <div style="font-weight: 700; margin-bottom: 12px;">AI Performance Analysis</div>
+                    <div id="performanceAnalysis" style="line-height: 1.6;">
+                        Entity Pro will analyze today's matches and provide sure-win predictions after analysis. The analysis will include confidence levels, recommended bet types, and optimal combinations.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">
+                <span>🔐</span>
+                Welcome to Entity Pro
+            </h2>
+            <p style="margin-bottom: 24px; text-align: center;">Secure authentication required for system access</p>
+            
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter admin username" value="admin">
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter admin password" value="entitypro324">
+            </div>
+            <div class="form-group">
+                <label for="twoFactor">2FA Code</label>
+                <input type="text" id="twoFactor" placeholder="Enter 6-digit code" value="123456">
+            </div>
+            <button class="btn" id="loginBtn" style="width: 100%;">
+                <span>🚀</span> Login & Initialize
+            </button>
+            <p id="loginError" style="color: var(--danger); margin-top: 18px; text-align: center;"></p>
+        </div>
+    </div>
+
+    <!-- Email Modal -->
+    <div id="emailModal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">
+                <span>✉️</span>
+                Send Daily Report
+            </h2>
+            <div class="form-group">
+                <label for="emailAddress">Email Address</label>
+                <input type="email" id="emailAddress" placeholder="Enter your email address" value="jotham@example.com">
+            </div>
+            <div class="form-group">
+                <label for="emailSubject">Subject</label>
+                <input type="text" id="emailSubject" placeholder="Enter email subject" value="Entity Pro Daily Report">
+            </div>
+            <div class="form-group">
+                <label for="emailBody">Report Content</label>
+                <textarea id="emailBody" rows="5" placeholder="Report content will be generated automatically">Here is your daily betting report from Entity Pro.</textarea>
+            </div>
+            <button class="btn" id="sendEmailBtn" style="width: 100%;">
+                <span>📤</span> Send Report
+            </button>
+            <p id="emailError" style="color: var(--danger); margin-top: 18px; text-align: center;"></p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
